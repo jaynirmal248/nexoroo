@@ -1,0 +1,18 @@
+NEXORO
+======
+Name: Nexoro
+Version: v1
+Made: 2026-11-15 (IST)
+Last modified: 2026-11-28-0037 IST
+Saved: 2026-11-28-0037 IST
+Live link: https://nexoroo.netlify.app/ (deployed via Netlify Drop; Firebase to be connected later)
+
+What it is: Jay's world board game - 12 countries, 60 states in 3 rings, real-life
+economy (cash + bank, salaries, loans, taxes, stocks, insurance), careers and
+degrees, health + hospitals, court + jail, Foryn/Zephyr card decks, casino,
+airports, trading, 2-4 players pass-and-play + computer (easy/medium/hard),
+Classic and Continuous modes, 3 board themes (Imperial / Orbit / Atlas), local saves + player profiles.
+
+Stack: React + Vite + TypeScript. Fully offline - no Firebase, no login.
+Zip contains: full source (src/, test/), built app (dist/), README with run steps.
+Run: npm install && npm run dev   (or open dist/ via any static server)
